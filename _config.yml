@@ -1,9 +1,9 @@
 # main text of home
 name: Edward Hu
-bio: Head of AI Modeling at Mercor; ex-OpenAI<br>Ph.D. advised by Yoshua Bengio<br>Inventor of LoRA and μP (muP)
+bio: Head of AI Modeling at Mercor; ex-OpenAI<br>Inventor of LoRA and μP (muP)
 
 # twitter summary info
-description: Edward Hu is leading model training and research at Mercor.
+description: Edward Hu leads model building at Mercor.
 
 # if it's an external image, update below for true
 # better with square images
@@ -58,7 +58,7 @@ github: edwardjhu
 authors:
   edwardjhu:
     name: Edward Hu, Ph.D.
-    bio: Head of AI Modeling at Mercor; ex-OpenAI<br>Ph.D. advised by Yoshua Bengio<br>Inventor of LoRA and μP (muP)
+    bio: Head of AI Modeling at Mercor; ex-OpenAI<br>Inventor of LoRA and μP (muP)
     external-image: false
     picture: assets/images/profile_422.jpg
     twitter: edwardjhu
